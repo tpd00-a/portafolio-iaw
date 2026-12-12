@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "titulo": "Este portafolio",
+    "descripcion": "Portafolio personal hecho con React y Vite, con los datos en JSON y desplegado en Netlify desde GitHub.",
+    "tecnologias": ["React", "JavaScript"],
+    "fecha": "2026-12-12",
+    "ejemplo": false
+  },
+  {
+    "id": 2,
+    "titulo": "Homelab con red segmentada",
+    "descripcion": "Red de laboratorio con VLAN separadas, cortafuegos y servicios autoalojados para practicar administración y defensa.",
+    "tecnologias": ["Redes", "Linux", "Seguridad"],
+    "fecha": "2026-11-20",
+    "ejemplo": true
+  },
+  {
+    "id": 3,
+    "titulo": "Auditor de logs SSH",
+    "descripcion": "Script en Python que lee los registros de autenticación de un servidor y lista las IP con muchos intentos fallidos de acceso.",
+    "tecnologias": ["Python", "Bash", "Linux", "Seguridad"],
+    "fecha": "2026-10-28",
+    "ejemplo": true
+  },
+  {
+    "id": 4,
+    "titulo": "Hardening de un servidor Linux",
+    "descripcion": "Guía y script para asegurar un servidor: SSH solo con claves, cortafuegos con ufw, fail2ban y actualizaciones automáticas.",
+    "tecnologias": ["Linux", "Bash", "Seguridad"],
+    "fecha": "2026-09-30",
+    "ejemplo": true
+  },
+  {
+    "id": 5,
+    "titulo": "Auditoría de cuentas en Windows",
+    "descripcion": "Script de PowerShell para un dominio de laboratorio: usuarios inactivos, contraseñas que no caducan y miembros del grupo de administradores.",
+    "tecnologias": ["PowerShell", "Seguridad"],
+    "fecha": "2026-03-14",
+    "ejemplo": true
+  },
+  {
+    "id": 6,
+    "titulo": "Escáner de puertos en Python",
+    "descripcion": "Programa que comprueba qué puertos están abiertos en los equipos de mi propio laboratorio y guarda el resultado en un informe.",
+    "tecnologias": ["Python", "Redes", "Seguridad"],
+    "fecha": "2026-01-22",
+    "ejemplo": true
+  },
+  {
+    "id": 7,
+    "titulo": "Copias de seguridad automáticas",
+    "descripcion": "Script con rsync y cron que hace copias periódicas, borra las más antiguas y registra el resultado de cada ejecución.",
+    "tecnologias": ["Bash", "Linux"],
+    "fecha": "2025-11-17",
+    "ejemplo": true
+  },
+  {
+    "id": 8,
+    "titulo": "Comprobador de contraseñas",
+    "descripcion": "Programa que valora la fortaleza de una contraseña según su longitud y variedad de caracteres, sin guardarla ni enviarla a ningún sitio.",
+    "tecnologias": ["Python", "Seguridad"],
+    "fecha": "2025-10-06",
+    "ejemplo": true
+  }
+]
