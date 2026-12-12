@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import Landing from './pages/Landing'
 
 export default App
 
@@ -11,7 +12,7 @@ function App() {
     <>
       <Header setPagina={setPagina} />
       <main>
-        <p>Página actual: {pagina}</p>
+        {pagina === 'inicio' && <Landing />}
       </main>
       <Footer />
     </>

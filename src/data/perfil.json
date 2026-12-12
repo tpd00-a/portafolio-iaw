@@ -1,0 +1,29 @@
+{
+  "nombre": "Tomás Pitaluga Díaz",
+  "rol": "Estudiante de ASIR · Camino a la ciberseguridad",
+  "ubicacion": "Mallorca",
+  "presentacion": "Estudio Administración de Sistemas Informáticos en Red y quiero dedicarme a la ciberseguridad. Me interesa entender cómo funcionan los sistemas y las redes para saber dónde se rompen y cómo protegerlos. Vengo de varios años de atención al cliente y soporte técnico, donde aprendí a diagnosticar problemas bajo presión y a explicarlos con claridad.",
+  "habilidades": [
+    "Linux",
+    "Redes",
+    "Bash",
+    "PowerShell",
+    "Python",
+    "HTML, CSS y JavaScript",
+    "React",
+    "SQL y PL/SQL",
+    "Resolución de incidencias"
+  ],
+  "intereses": ["Ciberseguridad", "Software libre", "Privacidad", "Self-hosting y homelab"],
+  "idiomas": ["Castellano: nativo", "Catalán: bilingüe", "Inglés: B2"],
+  "formacion": [
+    "FP Superior en ASIR (IES Emili Darder, 2025-2026, en curso)",
+    "Grado en Filosofía (UCM / UNED, 2024)"
+  ],
+  "experiencia": [
+    { "puesto": "Agente de Atención al Cliente y Soporte N1", "empresa": "Globalia Call Center (Pepephone)", "anio": "2026", "descripcion": "Diagnóstico de incidencias de conectividad en móvil y fibra, configuración de routers y escalado a N2 cuando el caso lo requería." },
+    { "puesto": "Revisor de coches", "empresa": "Gobycar, Mallorca", "anio": "2025", "descripcion": "Inspección técnica de daños y documentación de cada caso, con comunicación de cargos a los clientes." },
+    { "puesto": "Encargado de librería", "empresa": "La Biblioteca de Babel, Mallorca", "anio": "2025", "descripcion": "Responsable de la operativa diaria: pedidos, reposición, facturación y organización de eventos." },
+    { "puesto": "Agente de pasaje (handling)", "empresa": "Groundforce, Ibiza", "anio": "2019", "descripcion": "Atención al cliente, facturación y procesos de embarque, siguiendo procedimientos estrictos." }
+  ]
+}
