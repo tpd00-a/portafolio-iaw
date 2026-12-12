@@ -4,6 +4,7 @@ import Footer from './components/Footer'
 import Landing from './pages/Landing'
 import Proyectos from './pages/Proyectos'
 import Contacto from './pages/Contacto'
+import Newsletter from './pages/Newsletter'
 
 export default App
 
@@ -17,6 +18,7 @@ function App() {
         {pagina === 'inicio' && <Landing />}
         {pagina === 'proyectos' && <Proyectos />}
         {pagina === 'contacto' && <Contacto />}
+        {pagina === 'newsletter' && <Newsletter />}
       </main>
       <Footer />
     </>
