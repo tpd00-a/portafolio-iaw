@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180">
+  <rect width="600" height="180" fill="#111111"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#ececec">
+    <text x="60" y="45"><tspan fill="#ff2b3a" font-weight="bold">[x]</tspan> SSH solo con claves</text>
+    <text x="60" y="80"><tspan fill="#ff2b3a" font-weight="bold">[x]</tspan> cortafuegos ufw activo</text>
+    <text x="60" y="115"><tspan fill="#ff2b3a" font-weight="bold">[x]</tspan> fail2ban instalado</text>
+    <text x="60" y="150"><tspan fill="#ff2b3a" font-weight="bold">[x]</tspan> actualizaciones automáticas</text>
+  </g>
+</svg>

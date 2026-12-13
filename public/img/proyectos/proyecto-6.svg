@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180">
+  <rect width="600" height="180" fill="#111111"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14" text-anchor="middle">
+    <text x="300" y="35" fill="#999999">192.168.10.20</text>
+    <rect x="52" y="55" width="70" height="50" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="137" y="55" width="70" height="50" fill="#ff2b3a"/>
+    <rect x="222" y="55" width="70" height="50" fill="#ff2b3a"/>
+    <rect x="307" y="55" width="70" height="50" fill="#ff2b3a"/>
+    <rect x="392" y="55" width="70" height="50" fill="none" stroke="#333333" stroke-width="2"/>
+    <rect x="477" y="55" width="70" height="50" fill="none" stroke="#333333" stroke-width="2"/>
+    <text x="87" y="86" fill="#999999">21</text>
+    <text x="172" y="86" fill="#0a0a0a" font-weight="bold">22</text>
+    <text x="257" y="86" fill="#0a0a0a" font-weight="bold">80</text>
+    <text x="342" y="86" fill="#0a0a0a" font-weight="bold">443</text>
+    <text x="427" y="86" fill="#999999">3306</text>
+    <text x="512" y="86" fill="#999999">8080</text>
+  </g>
+  <rect x="200" y="135" width="14" height="14" fill="#ff2b3a"/>
+  <rect x="320" y="135" width="14" height="14" fill="none" stroke="#333333" stroke-width="2"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#999999">
+    <text x="222" y="147">abierto</text>
+    <text x="342" y="147">cerrado</text>
+  </g>
+</svg>

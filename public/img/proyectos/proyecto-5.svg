@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180">
+  <rect width="600" height="180" fill="#111111"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14">
+    <text x="30" y="40" fill="#ff2b3a">PS&gt; .\auditar-cuentas.ps1</text>
+    <g fill="#999999">
+      <text x="30" y="75">USUARIO</text>
+      <text x="220" y="75">ÚLTIMO ACCESO</text>
+      <text x="400" y="75">ADMIN</text>
+    </g>
+    <line x1="30" y1="85" x2="570" y2="85" stroke="#2a2a2a"/>
+    <g fill="#ececec">
+      <text x="30" y="110">jlopez</text>
+      <text x="220" y="110">2026-03-02</text>
+      <text x="400" y="110">no</text>
+      <text x="30" y="135">backup01</text>
+      <text x="220" y="135">2025-11-19</text>
+      <text x="400" y="135" fill="#ff2b3a" font-weight="bold">sí</text>
+      <text x="30" y="160">m.ferrer</text>
+      <text x="220" y="160">2026-09-30</text>
+      <text x="400" y="160">no</text>
+    </g>
+  </g>
+</svg>

@@ -53,6 +53,7 @@ function Proyectos() {
 
       {ordenados.map((p) => (
         <article key={p.id}>
+          <img src={`/img/proyectos/proyecto-${p.id}.svg`} alt={`Ilustración del proyecto ${p.titulo}`} />  
           <h2>{p.titulo}</h2>
           <p>{new Date(p.fecha).toLocaleDateString('es-ES')} · {p.tecnologias.join(' · ')}</p>
           <p>{p.descripcion}</p>
